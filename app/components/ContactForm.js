@@ -2,7 +2,14 @@
 
 import { useState } from "react";
 
-const projectTypes = ["Website", "Mobile App", "Web Application", "Custom Software", "SaaS Product", "Other"];
+const projectTypes = [
+  "Flutter Mobile App",
+  "Business Website",
+  "Custom Software",
+  "REST API Integration",
+  "Maintenance & Bug Fixing",
+  "Other",
+];
 const projectBudgets = ["Under ₹25,000", "₹25,000 – ₹50,000", "₹50,000 – ₹1,00,000", "₹1,00,000 – ₹3,00,000", "₹3,00,000+"];
 
 export default function ContactForm({ variant = "default" }) {
@@ -37,8 +44,8 @@ export default function ContactForm({ variant = "default" }) {
       <label>Email<input name="email" type="email" required maxLength="254" autoComplete="email" /></label>
       <label>Phone Number<input name="phone" type="tel" required minLength="7" maxLength="30" autoComplete="tel" /></label>
       <label>Company Name<input name="company" maxLength="160" autoComplete="organization" /></label>
-      <label>What do you want to build?<select name="service" defaultValue="Website" required>{projectTypes.map((projectType) => <option key={projectType}>{projectType}</option>)}</select></label>
-      <label>Project Budget<select name="budget" defaultValue=""><option value="">Select a range</option>{projectBudgets.map((budget) => <option key={budget}>{budget}</option>)}</select></label>
+      <label>Project Type<select name="service" defaultValue="" required><option value="">Choose a project type</option>{projectTypes.map((projectType) => <option key={projectType}>{projectType}</option>)}</select></label>
+      <label>Approximate Budget <span className="optional-field-label">(optional)</span><select name="budget" defaultValue=""><option value="">Select a range</option>{projectBudgets.map((budget) => <option key={budget}>{budget}</option>)}</select></label>
       <label className="full-field">Project Description<textarea name="message" required minLength="2" maxLength="5000" rows="4" /></label>
     </div>
     <input name="website" tabIndex="-1" autoComplete="off" aria-hidden="true" className="form-honeypot" />

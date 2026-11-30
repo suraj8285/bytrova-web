@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" role="img" aria-labelledby="title desc">
+  <title id="title">Bytrova professional logo</title>
+  <desc id="desc">Shield with growth chart and the Bytrova wordmark in a single professional brand mark.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" x2="1">
+      <stop offset="0" stop-color="#1b3a56"/>
+      <stop offset="1" stop-color="#112a3e"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8926d"/>
+      <stop offset="1" stop-color="#ef6a4d"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(80 0)">
+    <path d="M250 18c-62 0-118 24-161 66C46 126 20 182 20 245v48c0 89 62 169 162 214 99-45 162-125 162-214v-48c0-63-26-119-69-161-43-42-99-66-161-66Z" fill="url(#navy)"/>
+    <path d="M250 63c-48 0-91 19-125 52-43 42-65 96-65 149v36c0 70 47 127 115 164 68-37 115-94 115-164v-36c0-53-22-107-65-149-34-33-77-52-125-52Z" fill="#102b3f" opacity="0.95"/>
+
+    <path d="M122 175l48-61 54 43 53-73 75 108 29 30-18 24-34-30-60 74-51-35-46 18-42-18-28-13Z" fill="url(#orange)"/>
+
+    <path d="M115 169l45-35 45 28 57-67 62 89 23 12-15 30-47-28-49 45-33-23-52 21-29-17Z" fill="#f67f5b" opacity="0.45"/>
+
+    <path d="M248 94h23v93h-23z" fill="#112a3e"/>
+    <path d="M236 161l87-87h22l-87 87z" fill="#112a3e"/>
+    <path d="M286 95l60 29-90 79-14-58 44-50Z" fill="url(#orange)"/>
+
+    <path d="M155 90l48 36-38 54-63-52 53-38Z" fill="#112a3e" opacity="0.8"/>
+    <path d="M182 259l67-57 93 65-39 39-52-46-67 63-32-64Z" fill="#112a3e" opacity="0.78"/>
+  </g>
+
+  <text x="360" y="475" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="190" font-weight="700" letter-spacing="-12" fill="#b9bec4">bytrova</text>
+</svg>

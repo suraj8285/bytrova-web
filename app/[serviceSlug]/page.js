@@ -9,8 +9,8 @@ const servicePages = {
   },
   "mobile-app-development": {
     key: "app",
-    title: "Mobile App Development Company in Delhi",
-    description: "Plan and build Android and iOS apps with Bytrova, including Flutter app development for customers and business teams.",
+    title: "Flutter & Mobile App Development Company in Delhi",
+    description: "Plan and build Flutter apps for Android and iOS with Bytrova, with scope and integrations agreed for your project.",
   },
   "web-application-development": {
     key: "webapp",
@@ -34,8 +34,8 @@ const servicePages = {
   },
   "backend-api-development": {
     key: "backend",
-    title: "Backend & API Development",
-    description: "Secure backend systems, APIs, databases, authentication and integrations for digital products.",
+    title: "REST API Integration",
+    description: "Review and integrate available REST APIs into an app, website or business software project.",
   },
 };
 

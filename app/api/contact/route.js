@@ -4,6 +4,8 @@ import { Resend } from "resend";
 const submissions = new Map();
 const allowedServices = new Set([
   "Website",
+  "Business Website",
+  "Flutter Mobile App",
   "Mobile App",
   "Web Application",
   "Custom Software",
@@ -21,6 +23,8 @@ const allowedServices = new Set([
   "E-commerce Development",
   "UI/UX Design",
   "API Development",
+  "REST API Integration",
+  "Maintenance & Bug Fixing",
 ]);
 const submissionWindow = 10 * 60 * 1000;
 

@@ -4,25 +4,26 @@ import "./site.css";
 export const metadata = {
   metadataBase: new URL("https://www.bytrova.co.in"),
   title: {
-    default: "Bytrova | Website, App & Software Development Company",
+    default: "Bytrova | Flutter Apps & Business Websites",
     template: "%s | Bytrova",
   },
   description:
-    "Bytrova builds websites, mobile apps, web applications and custom software for startups and businesses in Delhi and across India.",
+    "Bytrova builds Flutter mobile apps, Android and iOS applications, business websites and custom software for startups and businesses in Delhi and across India.",
   keywords: [
     "software development company",
     "website development company",
+    "website development company in Delhi",
     "mobile app development company",
+    "Android app development",
     "web application development",
     "custom software development",
-    "Flutter app development",
+    "Flutter app development company",
     "SaaS development company",
-    "software development company Delhi",
-    "website development company Delhi",
-    "mobile app development company Delhi",
+    "software development company in Delhi",
+    "mobile app development company in Delhi",
   ],
   authors: [{ name: "Bytrova", url: "https://www.bytrova.co.in" }],
-  creator: "Bytrova Software Company",
+  creator: "Bytrova",
   publisher: "Bytrova",
   robots: {
     index: true,
@@ -69,9 +70,14 @@ const jsonLd = {
   logo: "https://www.bytrova.co.in/bytrova.png",
   image: "https://www.bytrova.co.in/bytrova.png",
   description:
-    "Bytrova builds websites, mobile applications, web applications and custom software for startups, entrepreneurs and businesses.",
+    "Bytrova builds Flutter mobile applications, business websites and custom software for startups, entrepreneurs and businesses.",
   telephone: "+919310996758",
   email: "bytrova1@gmail.com",
+  founder: {
+    "@type": "Person",
+    name: "Suraj Pal",
+    jobTitle: "Founder and Developer",
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: "New Delhi",
@@ -81,8 +87,22 @@ const jsonLd = {
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Software Development Services",
+    name: "Digital Product Development Services",
     itemListElement: [
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Flutter Mobile App Development",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Business Website Development",
+        },
+      },
       {
         "@type": "Offer",
         itemOffered: {
@@ -94,42 +114,14 @@ const jsonLd = {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Mobile App Development",
+          name: "REST API Integration",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Website Development",
-        },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Web Application Development",
-        },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "SaaS Development",
-        },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "UI/UX Design",
-        },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Backend & API Development",
+          name: "Application Maintenance and Bug Fixing",
         },
       },
     ],

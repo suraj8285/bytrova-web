@@ -1,11 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/css" href="https://www.xml-sitemaps.com/css/sitemap.css"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <url>
-       <loc>https://www.bytrova.co.in/</loc>
-       <lastmod>2026-07-31T10:25:38+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>1.0000</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.bytrova.co.in</loc></url>
+  <url><loc>https://www.bytrova.co.in/services</loc></url>
+  <url><loc>https://www.bytrova.co.in/website-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/mobile-app-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/web-application-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/custom-software-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/saas-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/ui-ux-design</loc></url>
+  <url><loc>https://www.bytrova.co.in/backend-api-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/services/website-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/services/mobile-app-development</loc></url>
+  <url><loc>https://www.bytrova.co.in/services/custom-software</loc></url>
+  <url><loc>https://www.bytrova.co.in/services/maintenance-support</loc></url>
+  <url><loc>https://www.bytrova.co.in/portfolio</loc></url>
+  <url><loc>https://www.bytrova.co.in/portfolio/tabletrail</loc></url>
+  <url><loc>https://www.bytrova.co.in/portfolio/reproute</loc></url>
+  <url><loc>https://www.bytrova.co.in/portfolio/glowdesk</loc></url>
+  <url><loc>https://www.bytrova.co.in/portfolio/opsatlas</loc></url>
+  <url><loc>https://www.bytrova.co.in/pricing</loc></url>
+  <url><loc>https://www.bytrova.co.in/about</loc></url>
+  <url><loc>https://www.bytrova.co.in/contact</loc></url>
+  <url><loc>https://www.bytrova.co.in/resources</loc></url>
+  <url><loc>https://www.bytrova.co.in/blog</loc></url>
+  <url><loc>https://www.bytrova.co.in/privacy</loc></url>
+  <url><loc>https://www.bytrova.co.in/terms</loc></url>
+  <url><loc>https://www.bytrova.co.in/products</loc></url>
+  <url><loc>https://www.bytrova.co.in/products/schoolos</loc></url>
 </urlset>
