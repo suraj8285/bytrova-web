@@ -71,7 +71,7 @@ const jsonLd = {
   image: "https://www.bytrova.co.in/bytrova.png",
   description:
     "Bytrova builds Flutter mobile applications, business websites and custom software for startups, entrepreneurs and businesses.",
-  telephone: "+919310996758",
+  telephone: "+918285234325",
   email: "bytrova1@gmail.com",
   founder: {
     "@type": "Person",
